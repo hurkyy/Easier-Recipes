@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "com.hurky.easierrecipes"
-version = "1.0.0"
+version = "1.1.0+26.x"
 
 repositories {
     mavenCentral()
@@ -11,18 +11,18 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:1.21.4-R0.1-SNAPSHOT")
+    compileOnly("io.papermc.paper:paper-api:26.1.2.build.74-stable")
 }
 
 java {
     toolchain {
-        languageVersion.set(JavaLanguageVersion.of(21))
+        languageVersion.set(JavaLanguageVersion.of(25))
     }
 }
 
 tasks.withType<JavaCompile> {
     options.encoding = "UTF-8"
-    options.release.set(21)
+    options.release.set(25)
     options.compilerArgs.add("-Xlint:deprecation")
 }
 
