@@ -1,0 +1,23 @@
+# ========================================================
+# Easier Recipes Configuration
+# ========================================================
+# Toggle each custom recipe on (true) or off (false).
+# When disabled, the vanilla recipe is automatically restored
+# (except Cobweb, which has no vanilla recipe).
+# Default: All enabled except netherite-ingot and shulker.
+# ========================================================
+
+recipes:
+  golden-apple: true
+  cobweb: true
+  anvil: true
+  ender-chest: true
+  netherite-ingot: false
+  shulker: false
+  wind-charges: true
+
+# Chat messages sent to players/console
+messages:
+  no-permission: "&cYou do not have permission to use this command."
+  reloaded: "&aConfiguration reloaded and recipes updated successfully."
+  only-players: "&cThis command can only be used by players."

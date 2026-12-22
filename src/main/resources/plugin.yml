@@ -1,0 +1,21 @@
+name: EasierRecipes
+version: '1.0.0'
+main: com.hurky.easierrecipes.EasierRecipesPlugin
+api-version: '1.21'
+description: Simplifies and modifies select crafting recipes for Paper.
+author: Hurky
+
+commands:
+  easierrecipes:
+    description: Opens the Easier Recipes GUI or reloads configuration.
+    usage: /<command> [reload]
+    aliases:
+      - easierrecipies
+      - er
+    permission: easierrecipes.admin
+    permission-message: "You do not have permission to use this command."
+
+permissions:
+  easierrecipes.admin:
+    description: Allows configuring Easier Recipes and reloading.
+    default: op
